@@ -7,3 +7,5 @@ print("Antal värden:", len(analyze_data))
 print("Första tio värdena:", analyze_data[:10])
 
 show_histogram(analyze_data)
+
+print("testar vad en ny branch innebär")
